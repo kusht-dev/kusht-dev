@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Kushagra Tiwari</h1>
-<h3 align="center">Aspiring Python Developer | Django · REST APIs · MySQL</h3>
+<h3 align="center">Aspiring Python Developer | FastAPI · REST APIs · MySQL</h3>
 <img align="right" alt="coding" width="400" src="https://giphy.com/gifs/dommespace-domme-space-programador-qgQUggAC3Pfv687qPC">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kusht-dev&label=Profile%20views&color=0e75b6&style=flat" alt="kusht-dev" /> </p>
 
-- 🌱 I’m currently learning **Building with Django & LLMs 🤖**
+- 🌱 I’m currently learning **Building with python - FastAPI & LLMs 🤖**
 
 - 👨‍💻 All of my projects are available at [https://test-portfolio-gamma-nine.vercel.app/](https://test-portfolio-gamma-nine.vercel.app/)
 
-- 💬 Ask me about **Django, REST APIs, Python, MySQL, Web App Development, API Testing with Postman**
+- 💬 Ask me about **FastAPI, REST APIs, Python, MySQL, Web App Development, API Testing with Postman**
 
 - 📫 How to reach me **kusht9219@gmail.com**
 
